@@ -1,0 +1,40 @@
+<!-- NAVBAR -->
+<nav
+    class="w-full flex items-center justify-between px-10 py-4 bg-white/70 backdrop-blur-md fixed top-0 left-0 z-50 shadow-sm">
+    <!-- LOGO -->
+    <div class="text-3xl font-black tracking-tight">
+        <span class="text-brand-blue-secondary-500">STOCK</span><span class="text-brand-blue-900">MATE</span>
+    </div>
+
+    <!-- MENÚ -->
+    <ul class="flex items-center gap-8 font-medium text-gray-700">
+        <li [routerLink]="['']" routerLinkActive="active-nav-item" [routerLinkActiveOptions]="{exact: true}"
+            class="cursor-pointer [&:not(.active-nav-item)]:hover:text-gray-900">
+            HOME
+        </li>
+
+        <li [routerLink]="['inventory/dashboard']" routerLinkActive="active-nav-item"
+            class="cursor-pointer [&:not(.active-nav-item)]:hover:text-gray-900">
+            INVENTARIO
+        </li>
+
+        <li [routerLink]="['finance']" routerLinkActive="active-nav-item"
+            class="cursor-pointer [&:not(.active-nav-item)]:hover:text-gray-900">
+            FINANZAS
+        </li>
+
+        <li [routerLink]="['restaurant']" routerLinkActive="active-nav-item"
+            class="cursor-pointer [&:not(.active-nav-item)]:hover:text-gray-900">
+            MI RESTAURANTE
+        </li>
+
+        <li [routerLink]="['profile']" routerLinkActive="active-nav-item"
+            class="cursor-pointer [&:not(.active-nav-item)]:hover:text-gray-900">
+            MI PERFIL
+        </li>
+
+        <li class="hover:text-gray-900 cursor-pointer">
+            SALIR
+        </li>
+    </ul>
+</nav>
